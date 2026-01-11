@@ -1,0 +1,20 @@
+### Запрос на кредита
+POST http://localhost:8081/api/credit-request
+Content-Type: application/json
+
+{
+  "loanAmount": 50000,
+  "loanTerm": 12,
+  "userIncome" : 30000,
+  "creditLoan": 10000,
+  "rating": 23
+}
+
+### Запрос на получение статуса заявки
+GET http://localhost:8081/api/1/status
+Content-Type: application/json
+
+
+{
+  "Id": "1"
+}
